@@ -1,0 +1,86 @@
+# GFN Windower settings
+# ---------------------------------------------------------------------------
+# This file is hot-reloaded: save it and the running app picks the changes up.
+# If the file has a syntax error the app keeps the last good settings, copies
+# the broken file to "settings.toml.bad" and shows the error in the GUI.
+# Missing keys use defaults; unknown keys are ignored. Every option here is
+# also available in the GUI and vice versa. Comments are preserved on save.
+
+[app]
+# Launch GFN Windower when you sign in to Windows (HKCU Run key).
+start_with_windows = false
+# Start hidden in the tray (no window flash).
+start_minimized = false
+# The minimize button hides the window to the tray.
+minimize_to_tray = true
+# The close (X) button hides the window to the tray instead of exiting.
+close_to_tray = true
+
+[hotkey]
+# Global toggle (windowed <-> fullscreen). Examples: "Ctrl+Shift+Y", "Ctrl+Alt+F9".
+# Use the GUI "Change" button to record a combination.
+combo = "Ctrl+Shift+G"
+
+[target]
+# Process name of the window to manage. ".exe" is optional, case-insensitive.
+process = "GeForceNOW.exe"
+# Optional: only match windows whose title CONTAINS this text (empty = any).
+title_contains = ""
+# Optional: only match windows with exactly this class name (empty = any).
+# Use the debug log ("Dump target info") to see the real values on your PC.
+class_name = ""
+
+[window]
+# "fixed"    = locked to the configured size/position; re-applied if GFN changes it.
+# "moveable" = applied once, then a normal frame (title bar, borders) is added
+#              so you can drag and resize. The original style returns on restore.
+mode = "fixed"
+# Keep the window above all others while windowed.
+always_on_top = false
+# Keep the window inside the monitor bounds.
+clamp_to_desktop = true
+# Moveable mode: remember the last position/size used before restoring.
+remember_geometry = true
+
+[geometry]
+# "720p" (1280x720), "1080p" (1920x1080), "1440p" (2560x1440) or "custom".
+# Any preset other than "custom" overrides width/height below.
+preset = "720p"
+# Client (inner) size in physical pixels, used when preset = "custom".
+width = 1280
+height = 720
+# Center on the chosen monitor (ignores x/y).
+center = true
+# Top-left of the window in virtual-desktop pixels when center = false.
+x = 100
+y = 100
+# Which monitor: "gfn" (where GFN is now), "primary" or "index".
+monitor = "gfn"
+# 0-based monitor number when monitor = "index" (left-to-right order).
+monitor_index = 0
+
+[auto]
+# Automatically window GFN when it goes fullscreen (e.g. when a game starts).
+enabled = true
+# Wait this long after fullscreen is detected before acting (milliseconds).
+delay_ms = 0
+# Feedback-loop guard: if GFN undoes our changes more than `fight_max` times
+# within `fight_window_secs`, stop enforcing for `fight_backoff_secs` and warn.
+fight_max = 6
+fight_window_secs = 5
+fight_backoff_secs = 30
+
+[debug]
+# Open a console window with the live log (same as the --console flag).
+console = false
+# Also write the log to gfn-windower.log next to the settings file.
+file_log = false
+
+[remembered]
+# Written by the app (moveable mode + remember_geometry). Delete or set
+# valid = false to forget.
+valid = false
+x = 0
+y = 0
+width = 1920
+height = 1080
