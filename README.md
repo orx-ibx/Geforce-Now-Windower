@@ -147,3 +147,14 @@ The original repository is licensed under the GNU General Public License v3.0. G
 Source code for GFN Windower is provided in this repository. Third-party notices are listed in [NOTICE](NOTICE).
 
 This software is not affiliated with, endorsed by, or sponsored by NVIDIA or GeForce NOW.
+
+## Contributing
+
+Bug reports, feature requests, and pull requests are welcome. Before submitting a change:
+
+1. Fork the repository and create a topic branch off `main`.
+2. Keep changes focused and include tests or notes when behavior changes.
+3. Run `cargo test` and `cargo clippy` locally.
+4. Open a pull request describing what changed and why.
+
+Issues and pull requests are handled on this repository's Issues and Pull Requests pages.
