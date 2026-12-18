@@ -8,19 +8,8 @@ It’s fast, using almost no CPU and only minimal RAM—no polling; window chang
 
 This project is based on [**GeForceNowWindowMover**](https://github.com/Th3C0D3R/GeForceNowWindowMover), created by **[Th3C0D3R](https://github.com/Th3C0D3R)**. GFN Windower builds on the original project's concepts and functionality.
 
-## Screenshots
-
-### Main window
-
-![GFN Windower main window](assets/screenshots/gfn-windower-main-window.jpg)
-
-### GeForce NOW in a window
 
 ![A GeForce NOW game window next to GFN Windower](assets/screenshots/gfn-windower-windowed-game.jpg)
-
-### System tray
-
-![GFN Windower tray menu](assets/screenshots/gfn-windower-tray-icon.jpg)
 
 ## Download and install
 
